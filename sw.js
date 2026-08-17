@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "saizhang-football-live-";
-const CACHE_NAME = `${CACHE_PREFIX}v8`;
+const CACHE_NAME = `${CACHE_PREFIX}v9`;
 const SCOPE_URL = new URL("./", self.registration.scope).href;
 const SCOPE_PATH = new URL(SCOPE_URL).pathname;
 const scopeAsset = (name) => new URL(name, self.registration.scope).href;
